@@ -47,6 +47,7 @@
             inherit pkgs source;
             minimumTrackingVersion = "2026.9";
             pinSchema = "oci";
+            trackStableOnly = true;
           };
           update-version = flake-lib.lib.mkUpdateVersion {
             inherit pkgs source;
