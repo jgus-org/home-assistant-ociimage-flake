@@ -1,5 +1,5 @@
 {
-  imageDigest = "sha256:43ce996bc9aa97a742da4b48b864875d2c8254cf2ff5836abbcb091ed9e629ac";
-  imageHash = "sha256-BuaS2to4kCtr5B81kE3iBI0D++ZbbGAy89dxIMvqIN4=";
-  version = "2026.12.2";
+  imageDigest = "sha256:956a5d9effc091888cd34cb0b6fb4f66c448d257d20519e72302557682734fd0";
+  imageHash = "sha256-hYBSrScyNBbz6/BWNwrJYfm46JwzvzC8EuJrljhqF4M=";
+  version = "2026.10.0";
 }
